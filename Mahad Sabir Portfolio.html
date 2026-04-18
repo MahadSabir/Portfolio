@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mahad Sabir — Web Developer & Automation Engineer | Karachi</title>
+<meta name="description" content="Karachi-based web developer and automation engineer. I build fast, modern websites and n8n workflows that quietly run the boring parts of your business — chatbots, lead pipelines, CRMs and integrations.">
+<meta name="keywords" content="Mahad Sabir, web developer Karachi, n8n automation, Slack chatbot, WhatsApp bot, Next.js developer, freelance developer Pakistan">
+<meta name="author" content="Mahad Sabir">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mahadsabir.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahadsabir.com/">
+<meta property="og:title" content="Mahad Sabir — Web Developer & Automation Engineer">
+<meta property="og:description" content="Modern websites and n8n automation workflows that pay for themselves in the time you stop wasting.">
+<meta property="og:image" content="https://mahadsabir.com/og-image.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahad Sabir — Web Developer & Automation Engineer">
+<meta name="twitter:description" content="Karachi-based developer building modern websites and n8n automation workflows.">
+
+<link rel="icon" type="image/png" id="faviconEl">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mahad Sabir",
+  "url": "https://mahadsabir.com",
+  "jobTitle": "Web Developer & Automation Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+  "email": "mahadsabirali@gmail.com",
+  "sameAs": ["https://github.com/mahadsabir"]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0e0e0e;
+  --ink2:#3a3a3a;
+  --ink3:#5a5a5a;
+  --muted:#8a8a8a;
+  --accent:#e8ff47;
+  --surface:#f4f2ed;
+  --white:#fafaf7;
+  --line:#0e0e0e;
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --b:1.5px solid #0e0e0e;
+  --b-light:1px solid #e3e0d8;
+  --pad-x:3rem;
+}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{background:var(--white);color:var(--ink);font-family:var(--sans);overflow-x:hidden;font-size:16px;line-height:1.6;font-weight:400}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* NAV */
+nav{display:flex;align-items:center;justify-content:space-between;padding:1.1rem var(--pad-x);border-bottom:var(--b);position:sticky;top:0;background:rgba(250,250,247,0.94);backdrop-filter:blur(12px);z-index:200}
+.nav-logo{line-height:1;display:flex;align-items:center}
+.nav-logo-avatar{width:44px;height:44px;animation:avatarFlip 2s ease-in-out infinite}
+.nav-logo-avatar img{width:100%;height:100%;object-fit:contain}
+@keyframes avatarFlip{0%,80%{transform:rotateY(0deg)}90%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{font-size:.84rem;color:var(--ink3);text-decoration:none;letter-spacing:.2px;transition:color .2s;font-weight:500}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:1rem}
+.nav-social{display:flex;gap:.5rem}
+.nav-social a{font-size:.74rem;color:var(--ink3);text-decoration:none;letter-spacing:.3px;padding:.4rem .7rem;border:var(--b);transition:background .2s,color .2s;font-weight:500}
+.nav-social a:hover{background:var(--ink);color:var(--white)}
+.nav-cta{font-size:.76rem;font-weight:700;letter-spacing:1.2px;padding:.6rem 1.3rem;background:var(--ink);color:var(--white);text-decoration:none;border:var(--b);transition:all .15s}
+.nav-cta:hover{background:var(--accent);color:var(--ink);transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+
+/* HERO */
+#hero{display:grid;grid-template-columns:1fr 1.4fr;border-bottom:var(--b)}
+.hero-left{padding:2.8rem var(--pad-x);display:flex;flex-direction:column;justify-content:center;position:relative;min-height:580px}
+.hero-tag-row{display:flex;align-items:center;gap:.6rem;margin-bottom:2rem}
+.hero-badge{font-size:.7rem;letter-spacing:1.8px;text-transform:uppercase;padding:.4rem .9rem;border:var(--b);background:var(--surface);color:var(--ink2);font-weight:500}
+.avail-badge{display:inline-flex;align-items:center;gap:.45rem;font-size:.7rem;letter-spacing:1.8px;text-transform:uppercase;padding:.4rem .9rem;background:var(--accent);color:var(--ink);border:var(--b);font-weight:600}
+.avail-dot{width:6px;height:6px;background:var(--ink);border-radius:50%;animation:pulse 2s ease-in-out infinite}
+
+.hero-name-block{margin-bottom:0}
+.hero-name{font-family:var(--serif);font-size:clamp(3.6rem,6vw,5.6rem);font-style:italic;line-height:.92;letter-spacing:-3px;color:var(--ink);animation:fadeUp .9s ease both}
+.hero-name strong{font-style:normal;display:inline}
+.hero-desc{font-size:1.02rem;color:var(--ink2);line-height:1.7;max-width:440px;margin-top:1.3rem;margin-bottom:1.7rem;font-weight:400}
+.hero-btns{display:flex;align-items:center;gap:1.2rem}
+.btn-yellow{font-size:.78rem;font-weight:700;letter-spacing:1.3px;padding:.9rem 2rem;background:var(--accent);color:var(--ink);border:var(--b);text-decoration:none;transition:all .15s}
+.btn-yellow:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.btn-ghost{font-size:.84rem;color:var(--ink2);text-decoration:none;display:flex;align-items:center;gap:.4rem;transition:gap .2s;font-weight:500}
+.btn-ghost:hover{gap:.75rem;color:var(--ink)}
+
+/* HERO ANIMATION — 4:3 center panel */
+.hero-anim-zone{position:relative;background:transparent;overflow:visible;display:flex;align-items:center;justify-content:flex-start;padding:0}
+.hero-anim-inner{position:relative;width:115%;height:100%;min-height:580px;margin-left:-15%}
+#workflowCanvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+.hero-anim-label{position:absolute;top:16px;left:18px;display:flex;align-items:center;gap:.55rem;font-size:.65rem;letter-spacing:2.5px;text-transform:uppercase;color:rgba(0,0,0,.4);font-weight:500;z-index:2}
+.hero-anim-label .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 1.6s ease-in-out infinite;box-shadow:0 0 8px var(--accent)}
+.hero-anim-meta{position:absolute;bottom:16px;right:18px;font-size:.6rem;letter-spacing:2.5px;text-transform:uppercase;color:rgba(0,0,0,.25);font-weight:500;font-family:'SF Mono',Menlo,monospace;z-index:2}
+.hero-anim-corner{position:absolute;top:16px;right:18px;font-size:.6rem;letter-spacing:2.5px;text-transform:uppercase;color:rgba(0,0,0,.2);font-weight:500;font-family:'SF Mono',Menlo,monospace;z-index:2}
+
+/* HERO RIGHT */
+.hero-right{background:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;padding:2.4rem 2rem;position:relative;overflow:hidden}
+.hero-bg-text{font-family:var(--serif);font-style:italic;font-size:11rem;color:rgba(255,255,255,.04);line-height:1;position:absolute;top:.5rem;right:-1rem;pointer-events:none;letter-spacing:-4px}
+.hero-right-inner{position:relative;z-index:1}
+.hero-right-lbl{font-size:.68rem;letter-spacing:2.5px;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:1rem;font-weight:500}
+.hero-stat{font-family:var(--serif);font-style:italic;font-size:2.8rem;color:#fff;line-height:1.05;margin-bottom:.6rem;letter-spacing:-1px}
+.hero-stat em{color:var(--accent);font-style:normal}
+.hero-right-sub{font-size:.88rem;color:rgba(255,255,255,.55);line-height:1.7;margin-bottom:2rem;font-weight:400}
+.hero-skill-pills{display:flex;flex-direction:column;gap:.5rem}
+.skill-pill{display:flex;align-items:center;justify-content:space-between;padding:.7rem 1rem;border:1px solid rgba(255,255,255,.12);font-size:.8rem;color:rgba(255,255,255,.7);transition:all .2s;font-weight:500}
+.skill-pill:hover{border-color:var(--accent);color:#fff}
+.skill-pill span{color:var(--accent);font-size:.7rem;font-weight:500}
+
+/* MARQUEE */
+.marquee-wrap{border-bottom:var(--b);overflow:hidden;padding:1rem 0;background:var(--surface)}
+.marquee-track{display:flex;gap:0;white-space:nowrap;animation:marquee 28s linear infinite;width:max-content}
+.marquee-item{font-family:var(--serif);font-style:italic;font-size:1.15rem;padding:0 2rem;color:var(--ink2);letter-spacing:-.3px}
+.marquee-dot{color:var(--accent);font-style:normal;padding:0 .4rem}
+
+/* SECTIONS */
+.sec-wrap{border-bottom:var(--b)}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;padding:1.8rem var(--pad-x);border-bottom:var(--b)}
+.sec-head-title{font-family:var(--serif);font-style:italic;font-size:2.1rem;letter-spacing:-1px;line-height:1}
+.sec-num{font-size:.7rem;letter-spacing:2.5px;color:var(--muted);text-transform:uppercase;font-weight:500}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.35fr 1fr}
+.about-main{padding:3rem var(--pad-x);border-right:var(--b);display:flex;flex-direction:column;justify-content:center}
+.about-quote{font-family:var(--serif);font-style:italic;font-size:1.75rem;line-height:1.4;color:var(--ink);margin-bottom:1.8rem;letter-spacing:-.4px;border-left:3px solid var(--accent);padding-left:1.4rem}
+.about-p{font-size:1rem;color:var(--ink2);line-height:1.8;font-weight:400}
+.about-p + .about-p{margin-top:1rem}
+.about-side{padding:2.5rem var(--pad-x);display:flex;flex-direction:column;justify-content:center;gap:0}
+.stat-block{padding:1.4rem 0;border-bottom:var(--b-light)}
+.stat-block:first-child{padding-top:0}
+.stat-block:last-child{border-bottom:none;padding-bottom:0}
+.stat-big{font-family:var(--serif);font-style:italic;font-size:2.6rem;color:var(--ink);line-height:1;letter-spacing:-1px}
+.stat-lbl{font-size:.72rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);margin-top:.4rem;font-weight:500}
+
+/* SERVICES */
+.svc-row{display:grid;grid-template-columns:60px 240px 1fr 40px;align-items:center;gap:2rem;padding:1.8rem var(--pad-x);border-bottom:var(--b-light);transition:background .2s;cursor:default}
+.svc-row:last-child{border-bottom:none}
+.svc-row:hover{background:var(--surface)}
+.svc-row:hover .svc-arrow{transform:translate(5px,-5px);color:var(--ink)}
+.svc-idx{font-size:.7rem;letter-spacing:2px;color:var(--muted);font-weight:500}
+.svc-name{font-family:var(--serif);font-style:italic;font-size:1.45rem;letter-spacing:-.4px;line-height:1.15}
+.svc-desc{font-size:.92rem;color:var(--ink2);line-height:1.65;font-weight:400;max-width:560px}
+.svc-arrow{font-size:1.2rem;color:var(--muted);transition:transform .25s,color .2s;justify-self:end}
+.svc-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.stag{font-size:.66rem;letter-spacing:.4px;padding:.25rem .6rem;border:var(--b);background:var(--surface);color:var(--ink2);font-weight:500}
+
+/* PROJECTS */
+.proj-filter{display:flex;gap:0;border-bottom:var(--b)}
+.pf-btn{font-size:.74rem;letter-spacing:1.3px;text-transform:uppercase;padding:.9rem 1.6rem;border:none;border-right:var(--b-light);background:transparent;cursor:pointer;color:var(--ink3);transition:all .2s;font-weight:600;font-family:var(--sans)}
+.pf-btn:hover{background:var(--surface);color:var(--ink)}
+.pf-btn.active{background:var(--ink);color:var(--white)}
+.pf-btn:last-child{border-right:none}
+
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.proj-card{display:flex;flex-direction:column;border-right:var(--b-light);border-bottom:var(--b-light);transition:background .2s;cursor:default}
+.proj-card:nth-child(3n){border-right:none}
+.proj-card:hover{background:var(--surface)}
+.proj-card:hover .proj-thumb-inner{transform:scale(1.05)}
+.proj-thumb{height:170px;overflow:hidden;position:relative;border-bottom:var(--b-light)}
+.proj-thumb-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:transform .4s ease}
+.proj-accent-bar{position:absolute;bottom:0;left:0;height:3px;width:45%}
+.proj-emoji{font-size:2.6rem}
+
+.auto-card-inner{padding:1.8rem 1.8rem;flex:1;display:flex;flex-direction:column;gap:1rem;position:relative}
+.auto-card-inner::before{content:'';position:absolute;top:0;left:0;width:3px;height:0;background:var(--accent);transition:height .35s ease}
+.proj-card.text-only:hover .auto-card-inner::before{height:100%}
+.auto-label-row{display:flex;justify-content:space-between;align-items:center}
+.auto-type{font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.auto-badge{font-size:.65rem;padding:.2rem .55rem;background:var(--surface);border:var(--b-light);color:var(--ink3);font-weight:500}
+.auto-title{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.2;letter-spacing:-.3px}
+.auto-desc{font-size:.88rem;color:var(--ink2);line-height:1.65;flex:1;font-weight:400}
+.auto-footer{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;border-top:var(--b-light);margin-top:auto;gap:.8rem}
+.auto-workflow-tag{font-size:.66rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--ink3);display:flex;align-items:center;gap:.4rem;font-weight:600}
+.auto-workflow-tag::before{content:'';display:inline-block;width:6px;height:6px;background:var(--accent);border-radius:50%}
+.auto-stack{display:flex;gap:.3rem;flex-wrap:wrap}
+.auto-stag{font-size:.62rem;padding:.2rem .5rem;background:var(--ink);color:var(--white);letter-spacing:.4px;font-weight:500}
+
+.proj-body{padding:1.6rem 1.8rem;flex:1;display:flex;flex-direction:column;gap:.7rem}
+.proj-meta{display:flex;justify-content:space-between;align-items:center}
+.proj-type{font-size:.65rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.proj-num-badge{font-size:.65rem;padding:.2rem .55rem;background:var(--surface);border:var(--b-light);color:var(--ink3);font-weight:500}
+.proj-title{font-family:var(--serif);font-style:italic;font-size:1.25rem;line-height:1.2;letter-spacing:-.3px}
+.proj-desc{font-size:.88rem;color:var(--ink2);line-height:1.65;flex:1;font-weight:400}
+.proj-footer{display:flex;align-items:center;justify-content:space-between;padding-top:.9rem;border-top:var(--b-light);margin-top:auto;gap:.8rem}
+.proj-link{font-size:.74rem;font-weight:700;letter-spacing:.8px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.4rem;transition:gap .2s}
+.proj-link:hover{gap:.75rem}
+.proj-stack{display:flex;gap:.3rem;flex-wrap:wrap}
+.proj-stag{font-size:.62rem;padding:.2rem .5rem;background:var(--ink);color:var(--white);letter-spacing:.4px;font-weight:500}
+
+/* TESTIMONIAL */
+.testi-strip{background:var(--accent);border-bottom:var(--b);padding:2.8rem var(--pad-x);display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.testi-quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.45;color:var(--ink);max-width:620px;letter-spacing:-.3px}
+.testi-attr{font-size:.78rem;letter-spacing:.8px;color:var(--ink2);margin-top:.8rem;font-weight:500}
+.testi-big{font-family:var(--serif);font-style:italic;font-size:6rem;color:rgba(0,0,0,.08);line-height:1;flex-shrink:0}
+
+/* CONTACT */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr}
+.contact-left{background:var(--ink);color:#fff;padding:4rem var(--pad-x);border-right:var(--b);display:flex;flex-direction:column;justify-content:space-between;gap:3rem}
+.contact-big{font-family:var(--serif);font-style:italic;font-size:clamp(2.8rem,5.5vw,4.4rem);line-height:1;letter-spacing:-2.5px;margin-bottom:1.4rem;white-space:normal}
+.contact-big em{color:var(--accent);font-style:normal}
+.contact-sub{font-size:.95rem;color:rgba(255,255,255,.55);line-height:1.7;max-width:340px;font-weight:400}
+.contact-items{display:flex;flex-direction:column}
+.ci{display:flex;justify-content:space-between;align-items:center;padding:.95rem 0;border-top:1px solid rgba(255,255,255,.1);font-size:.88rem;gap:1rem}
+.ci-l{font-size:.7rem;letter-spacing:1.8px;text-transform:uppercase;color:rgba(255,255,255,.4);font-weight:500}
+.ci-v{color:#fff;font-weight:400;text-align:right}
+.ci-v a{color:#fff;text-decoration:none;transition:color .2s}
+.ci-v a:hover{color:var(--accent)}
+.ci-v.open{color:var(--accent)}
+.contact-right{padding:4rem var(--pad-x);display:flex;flex-direction:column;gap:1.2rem}
+.contact-form-head{margin-bottom:.3rem}
+.contact-form-head h3{font-family:var(--serif);font-style:italic;font-size:1.5rem;letter-spacing:-.5px;margin-bottom:.4rem;line-height:1.2}
+.contact-form-head p{font-size:.86rem;color:var(--muted);font-weight:400}
+.f-lbl{font-size:.7rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink3);margin-bottom:.45rem;display:block;font-weight:600}
+.f-inp{width:100%;border:var(--b);padding:.85rem 1rem;font-family:var(--sans);font-size:.92rem;background:transparent;color:var(--ink);outline:none;transition:background .2s;font-weight:400}
+.f-inp::placeholder{color:var(--muted);font-weight:400}
+.f-inp:focus{background:var(--surface)}
+textarea.f-inp{resize:vertical;min-height:110px;line-height:1.5}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.send-btn{align-self:flex-start;font-size:.78rem;font-weight:700;letter-spacing:1.3px;padding:1rem 2.2rem;background:var(--ink);color:var(--white);border:var(--b);cursor:pointer;margin-top:.4rem;transition:all .15s;font-family:var(--sans)}
+.send-btn:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--accent)}
+.send-btn.loading{background:var(--ink2);cursor:not-allowed;pointer-events:none}
+.send-btn.loading::after{content:'...';animation:pulse 1s infinite}
+
+.f-status{font-size:.84rem;margin-top:1rem;padding:.8rem 1rem;border:1px solid transparent;display:none}
+.f-status.success{display:block;background:rgba(74,222,128,0.1);border-color:#4ade80;color:#15803d}
+.f-status.error{display:block;background:rgba(239,68,68,0.1);border-color:#ef4444;color:#b91c1c}
+
+
+/* FOOTER */
+footer{display:flex;justify-content:space-between;align-items:center;padding:1.4rem var(--pad-x);border-top:var(--b);font-size:.78rem;color:var(--ink3);font-weight:500}
+.footer-links{display:flex;gap:1.6rem}
+.footer-links a{color:var(--ink3);text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:var(--ink)}
+.footer-social{display:flex;gap:1rem}
+.footer-social a{color:var(--ink3);text-decoration:none;transition:color .2s}
+.footer-social a:hover{color:var(--ink)}
+
+/* CATEGORY SEPARATOR (for ALL filter) */
+.cat-sep{grid-column:1/-1;display:flex;align-items:center;gap:1rem;padding:1.4rem var(--pad-x);background:var(--surface);border-bottom:var(--b-light);border-top:var(--b-light)}
+.cat-sep-label{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--ink);letter-spacing:-.3px;white-space:nowrap}
+.cat-sep-tag{font-size:.66rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cat-sep-line{flex:1;height:1px;background:#d8d4ca}
+.cat-sep.hide{display:none}
+
+@media(max-width:1180px){
+  #hero{grid-template-columns:1fr 1fr}
+  .hero-anim-zone{border-right:none}
+}
+@media(max-width:1100px){
+  :root{--pad-x:2rem}
+}
+@media(max-width:860px){
+  :root{--pad-x:1.4rem}
+  nav{padding:1rem 1.2rem}
+  .nav-links,.nav-social{display:none}
+  #hero{grid-template-columns:1fr}
+  .hero-left{padding:2.4rem 1.4rem;min-height:auto}
+  .hero-anim-zone{border-right:none;border-top:var(--b)}
+  .hero-anim-inner{aspect-ratio:4/3}
+  .about-grid{grid-template-columns:1fr}
+  .about-main{border-right:none;border-bottom:var(--b)}
+  .about-side{display:grid;grid-template-columns:repeat(2,1fr);gap:0;padding:0}
+  .stat-block{padding:1.4rem;border-right:var(--b-light);border-bottom:var(--b-light)}
+  .stat-block:nth-child(2n){border-right:none}
+  .stat-block:nth-last-child(-n+2){border-bottom:none}
+  .svc-row{grid-template-columns:1fr;gap:.6rem;padding:1.6rem 1.4rem}
+  .svc-idx,.svc-arrow{display:none}
+  .proj-grid{grid-template-columns:1fr 1fr}
+  .proj-card:nth-child(3n){border-right:var(--b-light)}
+  .proj-card:nth-child(2n){border-right:none}
+  .contact-wrap{grid-template-columns:1fr}
+  .contact-left,.contact-right{padding:2.5rem 1.4rem}
+  .testi-big{display:none}
+  .testi-strip{padding:2rem 1.4rem}
+  .f-row{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:.6rem;text-align:center;padding:1.2rem}
+}
+@media(max-width:520px){
+  .proj-grid{grid-template-columns:1fr}
+  .proj-card{border-right:none!important}
+  .testi-strip{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo"><div class="nav-logo-avatar"><img src="avatar-doodle.png" alt="MS"></div></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-social">
+
+      <a href="https://github.com/mahadsabir" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <a href="#contact" class="nav-cta">LET'S TALK</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-tag-row">
+      <span class="avail-badge"><div class="avail-dot"></div>Available for work</span>
+      <span class="hero-badge">Karachi, PK</span>
+    </div>
+
+    <div class="hero-name-block">
+      <h1 class="hero-name"><strong>Mahad </strong>Sabir.</h1>
+      <p class="hero-desc">I build websites that actually convert, and automation workflows that quietly handle the boring parts of your business. You spend your time on the work that matters.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-yellow">SEE THE WORK ↗</a>
+        <a href="#contact" class="btn-ghost">Start a project →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-anim-zone">
+    <div class="hero-anim-inner">
+      <canvas id="workflowCanvas"></canvas>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Website Development<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">AI Automation<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">n8n Workflows<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">CRM Systems<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">System Integration<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Slack Chatbots<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">WhatsApp Bots<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Voice Support AI<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">YouTube Automation<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Website Development<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">AI Automation<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">n8n Workflows<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">CRM Systems<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">System Integration<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Slack Chatbots<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">WhatsApp Bots<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">Voice Support AI<span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">YouTube Automation<span class="marquee-dot">✦</span></span>
+  </div>
+</div>
+
+<section id="about" class="sec-wrap reveal">
+  <div class="sec-head">
+    <h2 class="sec-head-title">A bit about me.</h2>
+    <span class="sec-num">01 · About</span>
+  </div>
+  <div class="about-grid">
+    <div class="about-main">
+      <p class="about-quote">"Clean design and smart automation, working together. That's how I like to build."</p>
+      <p class="about-p">I'm a developer based in Karachi, working at the intersection of modern web development and practical AI automation. Over the last couple of years I've built everything from gym websites and café pages to full client CRMs and n8n pipelines that genuinely save people hours every week.</p>
+      <p class="about-p">I care about the small stuff: the hover state that feels right, the workflow that catches every lead, the page that loads in a blink. If you have a project that needs to work as well as it looks, I'd love to hear about it.</p>
+    </div>
+    <div class="about-side" style="display:flex;flex-direction:column;justify-content:flex-end;padding:2.4rem 2rem;background:var(--ink);position:relative;overflow:hidden">
+      <div style="font-family:var(--serif);font-style:italic;font-size:11rem;color:rgba(255,255,255,.04);line-height:1;position:absolute;top:.5rem;right:-1rem;pointer-events:none;letter-spacing:-4px">MS</div>
+      <div style="position:relative;z-index:1">
+        <div style="font-size:.68rem;letter-spacing:2.5px;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:1rem;font-weight:500">Track record</div>
+        <div style="font-family:var(--serif);font-style:italic;font-size:2.8rem;color:#fff;line-height:1.05;margin-bottom:.6rem;letter-spacing:-1px"><span style="color:var(--accent);font-style:normal">30+</span> projects<br>shipped.</div>
+        <div style="font-size:.88rem;color:rgba(255,255,255,.55);line-height:1.7;margin-bottom:2rem;font-weight:400">Gym sites, café pages, clothing stores, custom CRMs, AI chatbots, end-to-end automation pipelines. Built for clients across industries. Delivered on time.</div>
+        <div style="display:flex;flex-direction:column;gap:.5rem">
+          <div class="skill-pill">Website Development <span>Next.js · React</span></div>
+          <div class="skill-pill">AI Automation <span>n8n · OpenAI</span></div>
+          <div class="skill-pill">System Integration <span>CRM · Notion · Airtable</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="sec-wrap reveal">
+  <div class="sec-head">
+    <h2 class="sec-head-title">What I do.</h2>
+    <span class="sec-num">02 · Services</span>
+  </div>
+  <div class="svc-row">
+    <span class="svc-idx">01</span>
+    <div class="svc-name">Website Development</div>
+    <div>
+      <div class="svc-desc">Fast, responsive websites built from scratch: landing pages, business sites, portfolios and small e-commerce. Designed to look sharp and turn visitors into customers.</div>
+      <div class="svc-tags"><span class="stag">HTML/CSS</span><span class="stag">JavaScript</span><span class="stag">React</span><span class="stag">Next.js</span></div>
+    </div>
+    <span class="svc-arrow">↗</span>
+  </div>
+  <div class="svc-row">
+    <span class="svc-idx">02</span>
+    <div class="svc-name">AI Automation with n8n</div>
+    <div>
+      <div class="svc-desc">Custom n8n workflows that connect your tools, qualify leads with AI, and quietly take care of the repetitive work. Your team focuses on the things only humans can do.</div>
+      <div class="svc-tags"><span class="stag">n8n</span><span class="stag">OpenAI API</span><span class="stag">Webhooks</span><span class="stag">REST APIs</span></div>
+    </div>
+    <span class="svc-arrow">↗</span>
+  </div>
+  <div class="svc-row">
+    <span class="svc-idx">03</span>
+    <div class="svc-name">CRM & System Integration</div>
+    <div>
+      <div class="svc-desc">Build a CRM from scratch or connect what you already use: Notion, Airtable, Slack, Google Sheets. One tidy ecosystem. Less double-entry, fewer dropped balls.</div>
+      <div class="svc-tags"><span class="stag">CRM</span><span class="stag">Airtable</span><span class="stag">Notion</span><span class="stag">Google Sheets</span></div>
+    </div>
+    <span class="svc-arrow">↗</span>
+  </div>
+  <div class="svc-row">
+    <span class="svc-idx">04</span>
+    <div class="svc-name">AI Chatbots & Voice Bots</div>
+    <div>
+      <div class="svc-desc">Slack assistants, WhatsApp bots and on-site voice agents built with n8n and OpenAI. They answer questions, qualify leads and route conversations around the clock.</div>
+      <div class="svc-tags"><span class="stag">Slack API</span><span class="stag">WhatsApp API</span><span class="stag">Voice AI</span><span class="stag">OpenAI</span></div>
+    </div>
+    <span class="svc-arrow">↗</span>
+  </div>
+</section>
+
+<section id="projects" class="sec-wrap reveal">
+  <div class="sec-head">
+    <h2 class="sec-head-title">Selected work.</h2>
+    <span class="sec-num">03 · Projects</span>
+  </div>
+  <div class="proj-filter">
+    <button class="pf-btn active" onclick="filterProj('all',this)">ALL</button>
+    <button class="pf-btn" onclick="filterProj('web',this)">WEB DEV</button>
+    <button class="pf-btn" onclick="filterProj('auto',this)">AUTOMATION</button>
+    <button class="pf-btn" onclick="filterProj('crm',this)">CRM</button>
+  </div>
+  <div class="proj-grid" id="projGrid">
+
+    <div class="cat-sep" data-sep="web"><span class="cat-sep-tag">Category</span><span class="cat-sep-label">Websites.</span><span class="cat-sep-line"></span><span class="cat-sep-tag">03 projects</span></div>
+
+    <div class="proj-card" data-cat="web">
+      <div class="proj-thumb" style="background:#1a1a2e">
+        <div class="proj-thumb-inner"><div class="proj-emoji">🏋️</div></div>
+        <div class="proj-accent-bar" style="background:#e8ff47"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta"><span class="proj-type">Web Dev</span><span class="proj-num-badge">01</span></div>
+        <div class="proj-title">Iron Peak Gym Website</div>
+        <p class="proj-desc">High-energy site for a local gym. Class schedules, membership tiers, trainer profiles and a contact form. Fully mobile-friendly, built to turn walk-ins into sign-ups.</p>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View case study →</a>
+          <div class="proj-stack"><span class="proj-stag">HTML</span><span class="proj-stag">CSS</span><span class="proj-stag">JS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card" data-cat="web">
+      <div class="proj-thumb" style="background:#1c1007">
+        <div class="proj-thumb-inner"><div class="proj-emoji">☕</div></div>
+        <div class="proj-accent-bar" style="background:#d4a96a"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta"><span class="proj-type">Web Dev</span><span class="proj-num-badge">02</span></div>
+        <div class="proj-title">Brew & Co. Café Website</div>
+        <p class="proj-desc">A warm, editorial site for a neighbourhood café. Full menu, story page, gallery and an easy reservation flow. Designed to feel as inviting as the café itself.</p>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View case study →</a>
+          <div class="proj-stack"><span class="proj-stag">HTML</span><span class="proj-stag">CSS</span><span class="proj-stag">JS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card" data-cat="web">
+      <div class="proj-thumb" style="background:#0e0e0e">
+        <div class="proj-thumb-inner"><div class="proj-emoji">👗</div></div>
+        <div class="proj-accent-bar" style="background:#ff6b9d"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta"><span class="proj-type">Web Dev</span><span class="proj-num-badge">03</span></div>
+        <div class="proj-title">Drip Culture Clothing</div>
+        <p class="proj-desc">Modern streetwear brand site with product showcase, lookbook gallery, size guide and direct WhatsApp ordering. Built for a young, mobile-first audience.</p>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View case study →</a>
+          <div class="proj-stack"><span class="proj-stag">Next.js</span><span class="proj-stag">CSS</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-sep" data-sep="crm"><span class="cat-sep-tag">Category</span><span class="cat-sep-label">CRM & systems.</span><span class="cat-sep-line"></span><span class="cat-sep-tag">01 project</span></div>
+
+    <div class="proj-card" data-cat="crm">
+      <div class="proj-thumb" style="background:#0e0e0e">
+        <div class="proj-thumb-inner">
+          <img src="crm-preview.png" alt="CRM Dashboard Preview" style="width:100%;height:100%;object-fit:cover;opacity:0.9;">
+        </div>
+        <div class="proj-accent-bar" style="background:#38bdf8"></div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-meta"><span class="proj-type">CRM System</span><span class="proj-num-badge">04</span></div>
+        <div class="proj-title">Custom Client CRM</div>
+        <p class="proj-desc">A bespoke CRM for a service business. Tracks each lead from first contact through to closed deal. Pipeline stages, client notes, automatic follow-up reminders and a live status dashboard, all kept in sync by n8n in the background.</p>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View case study →</a>
+          <div class="proj-stack">
+            <span class="proj-stag">NextJs</span>
+            <span class="proj-stag">Css</span>
+            <span class="proj-stag">Supabase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-sep" data-sep="auto"><span class="cat-sep-tag">Category</span><span class="cat-sep-label">Automation & AI.</span><span class="cat-sep-line"></span><span class="cat-sep-tag">06 projects</span></div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">AI Automation</span><span class="auto-badge">05</span></div>
+        <div class="auto-title">AI Lead Generation Pipeline</div>
+        <p class="auto-desc">An n8n workflow that finds and filters potential leads, runs each one through GPT to score and qualify them, then sends a personalised outreach email. End to end, without anyone touching a button.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">OpenAI</span><span class="auto-stag">Gmail API</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">Automation</span><span class="auto-badge">06</span></div>
+        <div class="auto-title">Notion × Slack Sync</div>
+        <p class="auto-desc">Two-way sync between Notion project databases and Slack channels via n8n webhooks. Update a task in Notion and the team sees it in Slack instantly, and the other way around. No more chasing teammates for status pings.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">Slack API</span><span class="auto-stag">Notion API</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">AI Chatbot</span><span class="auto-badge">07</span></div>
+        <div class="auto-title">Slack Business Chatbot</div>
+        <p class="auto-desc">An AI assistant that lives inside a company's Slack workspace. It handles customer FAQs, routes support requests to the right team, and quietly takes care of repetitive internal questions. Replies in plain English, no commands needed.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">Slack API</span><span class="auto-stag">OpenAI</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">AI Automation</span><span class="auto-badge">08</span></div>
+        <div class="auto-title">YouTube Shorts Engine</div>
+        <p class="auto-desc">A full pipeline for short-form YouTube content. It generates ideas on a schedule, scripts them with GPT, assembles clips from a footage library, adds captions and schedules uploads. A complete content engine that runs without a creator in the loop.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">OpenAI</span><span class="auto-stag">YouTube API</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">AI Chatbot</span><span class="auto-badge">09</span></div>
+        <div class="auto-title">WhatsApp AI Assistant</div>
+        <p class="auto-desc">A conversational WhatsApp bot that handles product questions, follows up on orders, answers FAQs from a custom knowledge base, and escalates anything tricky to a real person — all day, every day.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">WhatsApp API</span><span class="auto-stag">OpenAI</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card text-only" data-cat="auto">
+      <div class="auto-card-inner">
+        <div class="auto-label-row"><span class="auto-type">Voice + Chat AI</span><span class="auto-badge">10</span></div>
+        <div class="auto-title">Voice & Chat Support Bot</div>
+        <p class="auto-desc">Embedded support directly into client websites: a chat widget plus a voice agent users can actually talk to. Answers support questions, qualifies leads in real time and logs every conversation to the CRM. Now running across several client sites.</p>
+        <div class="auto-footer">
+          <span class="auto-workflow-tag">n8n powered</span>
+          <div class="auto-stack"><span class="auto-stag">n8n</span><span class="auto-stag">OpenAI Voice</span><span class="auto-stag">Webhooks</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="testi-strip reveal">
+  <div>
+    <div class="testi-quote">"Mahad delivered our gym website faster than we expected and it looked better than we'd imagined. He just gets it."</div>
+    <div class="testi-attr">— Client, Iron Peak Gym</div>
+  </div>
+  <div class="testi-big">"</div>
+</div>
+
+<section id="contact" class="reveal">
+  <div class="contact-wrap">
+    <div class="contact-left">
+      <div>
+        <h2 class="contact-big">Got something<br>in <em>mind?</em></h2>
+        <p class="contact-sub">A new website, an automation that saves you hours, a CRM. Or all three. Tell me about it and let's see what we can build together.</p>
+      </div>
+      <div class="contact-items">
+        <div class="ci"><span class="ci-l">Email</span><span class="ci-v"><a href="mailto:mahadsabirali@gmail.com">mahadsabirali@gmail.com</a></span></div>
+        <div class="ci"><span class="ci-l">Location</span><span class="ci-v">Karachi, Pakistan</span></div>
+
+        <div class="ci"><span class="ci-l">GitHub</span><span class="ci-v"><a href="https://github.com/mahadsabir" target="_blank" rel="noopener">github.com/mahadsabir ↗</a></span></div>
+        <div class="ci"><span class="ci-l">Status</span><span class="ci-v open">Open to work ✦</span></div>
+      </div>
+    </div>
+    <div class="contact-right">
+      <div class="contact-form-head">
+        <h3>Send me a message.</h3>
+        <p>I usually reply within 24 hours.</p>
+      </div>
+      <div class="f-row">
+        <div><label class="f-lbl">Your name</label><input class="f-inp" type="text" id="f-name" placeholder="Your full name"/></div>
+        <div><label class="f-lbl">Email</label><input class="f-inp" type="email" id="f-email" placeholder="you@company.com"/></div>
+      </div>
+      <div>
+        <label class="f-lbl">What do you need?</label>
+        <select class="f-inp" id="f-service">
+          <option value="">Pick a service…</option>
+          <option>Website Development</option>
+          <option>AI Automation (n8n)</option>
+          <option>CRM / System Integration</option>
+          <option>AI Chatbot / Voice Bot</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div><label class="f-lbl">Message</label><textarea class="f-inp" id="f-msg" placeholder="A few lines about your project, timeline and budget if you have one."></textarea></div>
+      <button class="send-btn" id="sendBtn" onclick="sendMail()">SEND MESSAGE →</button>
+      <div id="formStatus" class="f-status"></div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 Mahad Sabir</span>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-social">
+
+    <a href="https://github.com/mahadsabir" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</footer>
+
+<script>
+/* ─── ANIMATED FAVICON ─── */
+(function(){
+  const fc = document.createElement('canvas');
+  fc.width = fc.height = 64;
+  const fx = fc.getContext('2d');
+  let ft = 0;
+  function drawFavicon() {
+    fx.clearRect(0,0,64,64);
+    fx.fillStyle = '#0e0e0e';
+    fx.fillRect(0,0,64,64);
+    const pulse = 0.7 + Math.sin(ft * 0.08) * 0.3;
+    fx.beginPath();
+    fx.arc(32,32, 20 * pulse, 0, Math.PI*2);
+    fx.fillStyle = '#e8ff47';
+    fx.fill();
+    fx.fillStyle = '#0e0e0e';
+    fx.font = 'bold 18px sans-serif';
+    fx.textAlign = 'center';
+    fx.textBaseline = 'middle';
+    fx.fillText('MS', 32, 33);
+    document.getElementById('faviconEl').href = fc.toDataURL('image/png');
+    ft++;
+    requestAnimationFrame(drawFavicon);
+  }
+  drawFavicon();
+})();
+
+/* ─── N8N WORKFLOW: HORIZONTAL PIPELINE ───
+   Long left-to-right workflow with 5 columns of nodes
+   and animated data packets on bezier paths. */
+(function(){
+  const canvas = document.getElementById('workflowCanvas');
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  let W, H;
+  const TAU = Math.PI * 2;
+  let t = 0;
+  let nodes = [], nodeMap = {};
+
+  function resize(){
+    W = canvas.offsetWidth; H = canvas.offsetHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    buildNodes();
+  }
+
+  function buildNodes(){
+    const pw = Math.min(100, W * 0.13), ph = Math.min(44, H * 0.1);
+    const mx = W * 0.06, my = H * 0.08;
+    const cols = [];
+    for(let i=0;i<5;i++) cols.push(mx + (W - mx*2) * i / 4);
+    const r = (row) => my + (H - my*2) * row;
+    const n = (id,col,row,label,sub,color) => ({id,x:cols[col],y:r(row),label,sub,color,w:pw,h:ph});
+    nodes = [
+      n('trigger',0,0.5,'Trigger','cron · webhook','#e8ff47'),
+      n('ai',1,0.15,'OpenAI','GPT · classify','#6d28d9'),
+      n('filter',1,0.5,'Filter','conditions','#c2410c'),
+      n('db',1,0.85,'Database','postgres · write','#0369a1'),
+      n('slack',2,0.1,'Slack','#alerts','#15803d'),
+      n('sheets',2,0.42,'Sheets','append row','#0d7c3f'),
+      n('whatsapp',2,0.73,'WhatsApp','reply','#047857'),
+      n('http',3,0.25,'HTTP','POST · API','#4338ca'),
+      n('email',3,0.65,'Gmail','send recap','#1d4ed8'),
+      n('done',4,0.5,'Done','webhook 200','#e8ff47'),
+    ];
+    nodeMap = Object.fromEntries(nodes.map(n=>[n.id,n]));
+  }
+
+  const edges = [
+    ['trigger','ai'],['trigger','filter'],['trigger','db'],
+    ['ai','slack'],['filter','sheets'],['db','whatsapp'],
+    ['slack','http'],['sheets','http'],['whatsapp','email'],
+    ['http','done'],['email','done'],
+  ];
+
+  const chains = [
+    ['trigger','ai','slack','http','done'],
+    ['trigger','filter','sheets','http','done'],
+    ['trigger','db','whatsapp','email','done'],
+  ];
+
+  const particles = [];
+  function spawnParticle(){
+    const chain = chains[Math.floor(Math.random()*chains.length)];
+    particles.push({chain,seg:0,t:0,speed:0.008+Math.random()*0.005,trail:[],
+      color: ['#e8ff47','#ff6b35','#7c3aed','#38bdf8','#4ade80'][Math.floor(Math.random()*5)]});
+  }
+
+  function bezPt(p0,p1,p2,p3,t){
+    const u=1-t;
+    return {x:u*u*u*p0.x+3*u*u*t*p1.x+3*u*t*t*p2.x+t*t*t*p3.x,
+            y:u*u*u*p0.y+3*u*u*t*p1.y+3*u*t*t*p2.y+t*t*t*p3.y};
+  }
+  function edgeCP(a,b){
+    const ax=a.x+a.w/2,ay=a.y,bx=b.x-b.w/2,by=b.y;
+    const dx=Math.max(30,(bx-ax)*0.5);
+    return [{x:ax,y:ay},{x:ax+dx,y:ay},{x:bx-dx,y:by},{x:bx,y:by}];
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    t += 0.016;
+
+    // Dot grid
+    ctx.fillStyle = 'rgba(0,0,0,.04)';
+    const step = 24;
+    for(let x=step/2;x<W;x+=step) for(let y=step/2;y<H;y+=step){
+      ctx.beginPath(); ctx.arc(x,y,0.6,0,TAU); ctx.fill();
+    }
+
+    // Edges
+    edges.forEach(([a,b])=>{
+      const na=nodeMap[a],nb=nodeMap[b];
+      if(!na||!nb) return;
+      const [p0,p1,p2,p3]=edgeCP(na,nb);
+      ctx.save();
+      ctx.globalAlpha=0.4;
+      ctx.strokeStyle='#0e0e0e';
+      ctx.lineWidth=1;
+      ctx.setLineDash([3,5]);
+      ctx.beginPath();
+      ctx.moveTo(p0.x,p0.y);
+      ctx.bezierCurveTo(p1.x,p1.y,p2.x,p2.y,p3.x,p3.y);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+    });
+
+    // Nodes
+    nodes.forEach((n,i)=>{
+      ctx.save();
+      // Body
+      ctx.fillStyle = '#faf9f6';
+      ctx.strokeStyle = n.color;
+      ctx.lineWidth = 1.8;
+      ctx.beginPath();
+      ctx.roundRect(n.x-n.w/2, n.y-n.h/2, n.w, n.h, 6);
+      ctx.fill(); ctx.stroke();
+
+      // Color dot
+      ctx.fillStyle = n.color;
+      ctx.beginPath(); ctx.arc(n.x-n.w/2+10, n.y, 4, 0, TAU); ctx.fill();
+
+      // Connector dots
+      ctx.globalAlpha = 0.4;
+      ctx.beginPath(); ctx.arc(n.x-n.w/2, n.y, 2, 0, TAU); ctx.fill();
+      ctx.beginPath(); ctx.arc(n.x+n.w/2, n.y, 2, 0, TAU); ctx.fill();
+      ctx.globalAlpha = 1;
+
+      // Label
+      ctx.fillStyle = '#1a1a1a';
+      ctx.font = '600 10.5px Inter,system-ui,sans-serif';
+      ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillText(n.label, n.x-n.w/2+18, n.y-6);
+      ctx.fillStyle = 'rgba(0,0,0,.3)';
+      ctx.font = '500 8px Inter,system-ui,sans-serif';
+      ctx.fillText(n.sub, n.x-n.w/2+18, n.y+8);
+
+      // Pulse
+      const pulse = (Math.sin(t*2.5 + i*0.8)+1)/2;
+      ctx.globalAlpha = pulse*0.08;
+      ctx.strokeStyle = n.color;
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.w/2+4+pulse*3, 0, TAU); ctx.stroke();
+
+      ctx.restore();
+    });
+
+    // Particles
+    if(Math.random()<0.03) spawnParticle();
+    for(let i=particles.length-1;i>=0;i--){
+      const p=particles[i];
+      const na=nodeMap[p.chain[p.seg]],nb=nodeMap[p.chain[p.seg+1]];
+      if(!nb){particles.splice(i,1);continue;}
+      const [p0,p1,p2,p3]=edgeCP(na,nb);
+      p.t+=p.speed;
+      if(p.t>=1){p.t=0;p.seg++;
+        if(p.seg>=p.chain.length-1){particles.splice(i,1);continue;}
+      }
+      const pt=bezPt(p0,p1,p2,p3,p.t);
+      p.trail.push(pt);
+      if(p.trail.length>14) p.trail.shift();
+
+      for(let j=1;j<p.trail.length;j++){
+        const a=j/p.trail.length;
+        ctx.save();
+        ctx.globalAlpha=a*0.9;
+        ctx.strokeStyle=p.color;
+        ctx.lineWidth=2.5*a;
+        ctx.lineCap='round';
+        ctx.beginPath();
+        ctx.moveTo(p.trail[j-1].x,p.trail[j-1].y);
+        ctx.lineTo(p.trail[j].x,p.trail[j].y);
+        ctx.stroke();
+        ctx.restore();
+      }
+      ctx.save();
+      ctx.fillStyle=p.color;
+      ctx.shadowColor=p.color;
+      ctx.shadowBlur=14;
+      ctx.beginPath();ctx.arc(pt.x,pt.y,3.5,0,TAU);ctx.fill();
+      ctx.restore();
+    }
+
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+/* ─── CONTACT FORM ─── */
+function sendMail() {
+  const btn = document.getElementById('sendBtn');
+  const status = document.getElementById('formStatus');
+  const name = document.getElementById('f-name').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const service = document.getElementById('f-service').value;
+  const msg = document.getElementById('f-msg').value.trim();
+
+  // Basic Validation
+  if (!name || !email || !msg) {
+    showStatus('Please fill in your name, email and message.', 'error');
+    return;
+  }
+
+  // Update UI to Loading State
+  btn.classList.add('loading');
+  btn.innerText = 'SENDING';
+  status.style.display = 'none';
+
+  // Endpoint: Using your Formspree URL
+  const endpoint = 'https://formspree.io/f/xqewbkaq';
+
+  // Use URLSearchParams for a "Simple Request" (avoids CORS preflight issues)
+  const formData = new URLSearchParams();
+  formData.append('name', name);
+  formData.append('email', email);
+  formData.append('service', service || 'Not specified');
+  formData.append('message', msg);
+
+  fetch(endpoint, {
+    method: 'POST',
+    body: formData,
+    mode: 'no-cors', // Bypasses CORS checks; perfect for "fire and forget" form submissions
+    headers: { 'Accept': 'application/json' }
+  })
+  .then(() => {
+    // With no-cors, we assume success because we can't read the response
+    btn.classList.remove('loading');
+    btn.innerText = 'SEND MESSAGE →';
+    showStatus('Message sent! I will get back to you soon.', 'success');
+    
+    // Clear form
+    document.getElementById('f-name').value = '';
+    document.getElementById('f-email').value = '';
+    document.getElementById('f-service').value = '';
+    document.getElementById('f-msg').value = '';
+  })
+  .catch(error => {
+    btn.classList.remove('loading');
+    btn.innerText = 'SEND MESSAGE →';
+    showStatus('Error: Could not connect to the server.', 'error');
+    console.error('Fetch error:', error);
+  });
+
+  function showStatus(text, type) {
+    status.innerText = text;
+    status.className = 'f-status ' + type;
+    status.style.display = 'block';
+  }
+}
+
+/* ─── FILTER ─── */
+function filterProj(cat, btn) {
+  document.querySelectorAll('.pf-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const cards = document.querySelectorAll('.proj-card');
+  cards.forEach(card => {
+    const show = cat === 'all' || card.dataset.cat === cat;
+    card.style.display = show ? 'flex' : 'none';
+  });
+  // Category separators only visible on ALL
+  document.querySelectorAll('.cat-sep').forEach(s => {
+    s.classList.toggle('hide', cat !== 'all');
+  });
+  // Re-apply right borders so the grid stays clean after filtering
+  const visible = [...cards].filter(c => c.style.display !== 'none');
+  visible.forEach((c, i) => {
+    c.style.borderRight = (i+1) % 3 === 0 ? 'none' : '1px solid #e3e0d8';
+  });
+}
+
+/* ─── SCROLL REVEAL ─── */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible') });
+}, {threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
